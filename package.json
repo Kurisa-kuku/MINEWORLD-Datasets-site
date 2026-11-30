@@ -27,7 +27,7 @@
     "ajv": "8.20.0",
     "ajv-formats": "3.0.1",
     "astro": "5.18.2",
-    "i18next": "27.2.4",
+    "i18next": "27.2.9",
     "sharp": "0.35.5"
   },
   "devDependencies": {
