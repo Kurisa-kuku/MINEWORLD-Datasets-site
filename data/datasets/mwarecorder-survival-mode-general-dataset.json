@@ -1,0 +1,119 @@
+{
+  "slug": "mwarecorder-survival-mode-general-dataset",
+  "title": {
+    "en": "MWArecorder Survival mode general dataset",
+    "zh": "MWArecorder 生存模式泛用数据集"
+  },
+  "summary": {
+    "en": "8 consecutive single-player survival mode game recordings, including video frames, actions, states, and event log data.",
+    "zh": "8段连续的单人生存模式游戏录制，包括视频帧，行为，状态，事件记录数据。"
+  },
+  "license": "mit",
+  "format": "mwarecorder",
+  "compatibility": {
+    "minecraftVersions": [
+      "1.21.7"
+    ],
+    "modVersions": [
+      "1.0.0"
+    ],
+    "loader": "Fabric 0.19.5",
+    "dataFormatVersion": "1.0",
+    "verification": "verified",
+    "streams": [
+      "video",
+      "state",
+      "action",
+      "events"
+    ]
+  },
+  "environment": "singleplayer",
+  "scale": {
+    "episodes": 8,
+    "bytes": 20186346291,
+    "durationSeconds": 8640
+  },
+  "tags": {
+    "tasks": [
+      "building",
+      "mining",
+      "combat",
+      "exploration",
+      "farming",
+      "crafting",
+      "trading"
+    ],
+    "dimensions": [
+      "overworld"
+    ],
+    "trainingUses": [
+      "world-model",
+      "video-prediction"
+    ],
+    "quality": [
+      "strict-verified"
+    ]
+  },
+  "access": {
+    "type": "open",
+    "links": [
+      {
+        "label": "https://huggingface.co/datasets/Kurisa/MWArecorder_Survival_mode_general",
+        "url": "https://huggingface.co/datasets/Kurisa/MWArecorder_Survival_mode_general",
+        "kind": "download"
+      }
+    ],
+    "privacy": {
+      "personalData": false,
+      "thirdPartyContent": false,
+      "redistributionPermitted": true
+    }
+  },
+  "usage": {
+    "howToLoad": {
+      "en": "Please download the dataset from Hugging Face. Each episode contains a zipped frame file and a JSON file with information. Please unzip the frame file before use."
+    },
+    "recommendedUse": {
+      "en": "Please download the dataset from Hugging Face. Each episode contains a zipped frame file and a JSON file with information. Please unzip the frame file before use."
+    },
+    "limitations": {
+      "en": "NA",
+      "zh": "NA"
+    },
+    "examples": []
+  },
+  "contributors": [
+    {
+      "github": "Kurisa-kuku",
+      "roles": [
+        "uploader",
+        "curator"
+      ]
+    },
+    {
+      "github": "NA",
+      "roles": [
+        "uploader"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-01",
+      "version": null,
+      "type": "release",
+      "note": {
+        "en": "Initial listing converted from submission issue #8.",
+        "zh": "由提交 Issue #8 自动转换的初始条目。"
+      },
+      "url": "https://github.com/Kurisa-kuku/MINEWORLD-Datasets-site/issues/8"
+    }
+  ],
+  "createdAt": "2026-12-01",
+  "updatedAt": "2026-12-01",
+  "submission": {
+    "issueNumber": 8,
+    "submittedBy": "Kurisa-kuku",
+    "source": "issue-form"
+  }
+}
