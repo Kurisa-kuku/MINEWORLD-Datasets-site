@@ -89,12 +89,6 @@
         "uploader",
         "curator"
       ]
-    },
-    {
-      "github": "NA",
-      "roles": [
-        "uploader"
-      ]
     }
   ],
   "history": [
@@ -105,6 +99,16 @@
       "note": {
         "en": "Initial listing converted from submission issue #8.",
         "zh": "由提交 Issue #8 自动转换的初始条目。"
+      },
+      "url": "https://github.com/Kurisa-kuku/MINEWORLD-Datasets-site/issues/8"
+    },
+    {
+      "date": "2026-12-01",
+      "version": null,
+      "type": "correction",
+      "note": {
+        "en": "Removed the placeholder contributor @NA. The value \"NA\" in the submission meant that there were no additional contributors.",
+        "zh": "移除占位贡献者 @NA。提交中的“NA”表示没有其他贡献者。"
       },
       "url": "https://github.com/Kurisa-kuku/MINEWORLD-Datasets-site/issues/8"
     }
